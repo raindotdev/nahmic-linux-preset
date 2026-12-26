@@ -1,6 +1,6 @@
 # Nahmic Linux Preset
 
-**LOQ Movies and Music** is a standalone EasyEffects output preset for the Lenovo LOQ 15IRX9 laptop speakers on Fedora. It uses four filters, a compressor and a limiter to bring out dialogue and soften volume peaks.
+**LOQmusic** is a standalone EasyEffects output preset for the Lenovo LOQ 15IRX9 laptop speakers on Fedora. It uses four filters, a compressor and a limiter to bring out dialogue and soften volume peaks.
 
 ## Import into EasyEffects
 
