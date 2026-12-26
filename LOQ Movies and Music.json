@@ -1,0 +1,57 @@
+{
+  "output": {
+    "blocklist": [],
+    "plugins_order": [
+      "filter#0",
+      "filter#1",
+      "filter#2",
+      "filter#3",
+      "compressor#0",
+      "limiter#0"
+    ],
+    "filter#0": {
+      "type": "High-pass",
+      "frequency": 92,
+      "gain": 0,
+      "quality": 0.707,
+      "bypass": false
+    },
+    "filter#1": {
+      "type": "Bell",
+      "frequency": 240,
+      "gain": 1.5,
+      "quality": 1,
+      "bypass": false
+    },
+    "filter#2": {
+      "type": "Bell",
+      "frequency": 2100,
+      "gain": 1.8,
+      "quality": 0.8,
+      "bypass": false
+    },
+    "filter#3": {
+      "type": "Bell",
+      "frequency": 4900,
+      "gain": 0.6,
+      "quality": 1,
+      "bypass": false
+    },
+    "compressor#0": {
+      "threshold": -16,
+      "ratio": 1.8,
+      "attack": 12,
+      "release": 150,
+      "knee": -6,
+      "makeup": 3.5,
+      "bypass": false
+    },
+    "limiter#0": {
+      "threshold": -1.5,
+      "gain-boost": false,
+      "lookahead": 5,
+      "release": 60,
+      "bypass": false
+    }
+  }
+}
